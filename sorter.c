@@ -1,26 +1,17 @@
 #include <stdio.h>
 #include <stdlib.h>
 int main (){
-    printf("Type a number: ");
+    printf("Type a number between 0 and 10: ");
     int x, comparison;
     scanf("%d", &x);
-    int y = rand();
+    srand(time(0));
+    int y = (rand()%10)+1;
     printf("The random number is: %d\n",y);
     if (x == y){
-        comparison = 1;
+        printf("Booya !");
     }
     else{ 
-        comparison = 0;
-    }
-    switch (x)
-    {
-    case 1 :
-        printf("Booya !");
-        break;
-    
-    default:
         printf("Too bad, try again");
-        break;
     }
 
     return 0;
